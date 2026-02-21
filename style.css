@@ -1,0 +1,99 @@
+/* Estilo para o Dossiê: O Grito Silenciado */
+:root {
+    --text-color: #1a1a1a;
+    --accent-color: #bc0000; /* Vermelho para destaque e denúncia */
+    --bg-color: #fdfdfd;
+    --serif-font: 'Playfair Display', serif;
+    --body-font: 'Roboto', sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: var(--body-font);
+    line-height: 1.8;
+    margin: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header de Impacto */
+.main-header {
+    background-color: #000;
+    color: #fff;
+    padding: 100px 20px;
+    text-align: center;
+    border-bottom: 5px solid var(--accent-color);
+}
+
+.edition {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.9rem;
+    color: #888;
+}
+
+h1 {
+    font-family: var(--serif-font);
+    font-size: 4rem;
+    margin: 10px 0;
+}
+
+.lead {
+    font-size: 1.4rem;
+    font-weight: 300;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Corpo da Matéria */
+.materia {
+    margin: 60px 0;
+}
+
+.parte-tag {
+    color: var(--accent-color);
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+h2 {
+    font-family: var(--serif-font);
+    font-size: 2.5rem;
+    margin-top: 10px;
+}
+
+.quote {
+    border-left: 4px solid var(--accent-color);
+    padding-left: 20px;
+    margin: 40px 0;
+    font-family: 'Libre Baskerville', serif;
+    font-size: 1.2rem;
+    color: #444;
+}
+
+/* Divisores e Footer */
+.divider {
+    border: 0;
+    height: 1px;
+    background: #ddd;
+    margin: 40px 0;
+}
+
+.main-footer {
+    text-align: center;
+    padding: 40px;
+    background: #f4f4f4;
+    font-size: 0.9rem;
+    margin-top: 80px;
+}
+
+/* Responsividade para Celular */
+@media (max-width: 600px) {
+    h1 { font-size: 2.5rem; }
+    h2 { font-size: 1.8rem; }
+}
